@@ -2,7 +2,7 @@
 title: Inbox Overview
 description: Manage all your WhatsApp customer conversations in one inbox — filter, assign, and reply in real time
 sidebar_position: 1
-keywords: [WhatsApp inbox, WhatsApp chat management, team inbox WhatsApp, WhatsApp business inbox]
+keywords: [WhatsApp inbox, WhatsApp chat management, team inbox WhatsApp, WhatsApp business inbox, multiple WhatsApp numbers inbox]
 ---
 
 ## What is the Inbox?
@@ -65,6 +65,59 @@ This "answer from anywhere" behaviour is on by default. Owners and admins can co
 2. Type a contact's name or phone number to find their conversation
 ![Searching the conversation list for a customer by name](/img/docs/chat/inbox-overview-search.png)
 
+If your business has more than one WhatsApp number, search sits behind a small search icon instead. See [Searching when you have several numbers](#searching-when-you-have-several-numbers).
+
+### When you have more than one WhatsApp number
+
+If you have connected two or more WhatsApp numbers, each number keeps its own chats. So when the same customer messages two of your numbers, you see **two chats**, one for each number. Your reply always goes out from the number that chat belongs to, so the customer hears back on the number they wrote to.
+
+Waplify links these chats together so you never lose track of who you are talking to.
+
+:::info
+Everything in this section only shows up for businesses with two or more WhatsApp numbers. With one number, your inbox looks exactly as described above.
+:::
+
+#### See which number a chat is on
+
+In the chat list, each customer's photo has a **small badge** in the corner showing the photo of your number that the chat is on. Hover over the badge to see the number's name.
+
+<!-- screenshot: Chat list rows with a small number photo badge on each customer's photo -->
+
+#### Show chats from one number
+
+Above the chat list there is a **numbers button**. It says **All numbers** when you are seeing chats from every number.
+
+1. Click the numbers button
+2. Pick one number to see only its chats, or pick **All numbers** to see everything again
+
+The menu shows how many unread chats each number has. If you have six or more numbers, a **Search numbers** box appears at the top of the menu. Waplify remembers your choice on this device.
+
+<!-- screenshot: Numbers button menu with All numbers, each number and its unread count -->
+
+You only see the numbers your admin has given you access to.
+
+#### Searching when you have several numbers
+
+1. Click the **search icon** next to the numbers button, or press **/** on your keyboard (when you are not typing in a box)
+2. Type a contact's name or phone number
+3. Press **Esc** or click the **X** to clear the search and close it
+
+<!-- screenshot: Search box open across the top of the chat list -->
+
+#### Switch between a customer's chats
+
+When you open a chat, the header shows the name of the number the chat is on. If the same customer also has chats on your other numbers, you will see a tag next to the number name, such as **2 chats**.
+
+1. Click the number name or the **2 chats** tag
+2. A menu opens with every chat you have with this customer. Each one shows the number, the last message, the time, and any unread messages. A tick marks the chat you have open.
+3. Click a chat to switch to it
+
+<!-- screenshot: Chat header with the number name, the "2 chats" tag and the open menu -->
+
+A **blue dot** on the tag means another chat with this customer has unread messages. It goes away once you open that chat.
+
+If a number has been disconnected, its chat says **Read only** in the menu. You can still open it and read the history.
+
 ### Checking conversation counts
 
 At the top of the inbox, you can see a summary of your conversations by status — how many are open, how many total conversations you have.
@@ -75,6 +128,9 @@ At the top of the inbox, you can see a summary of your conversations by status �
 - **Open conversations** (within the 24-hour window) are the best time to engage — you can [send free-form text](./sending-messages.md) without needing a template
 - If a conversation is closed, send a template message to re-engage the contact
 - Use the inbox to handle customer support queries, follow up on campaign responses, and build relationships. Save time on repetitive replies with [Quick Responses](./quick-responses.md)
+- With more than one number, glance at the **chats** tag in the header before you reply. If the customer already asked something on your other number, you can answer both in one go
+- Give each number a clear name and photo, so the badges in your chat list are easy to tell apart
+- If a customer often writes to more than one of your numbers, an owner or admin can turn on [Same agent on every number](../team/inbox-setup.md#same-agent-on-every-number) so one teammate handles all of their chats
 
 ## Frequently asked questions
 
@@ -101,6 +157,18 @@ WhatsApp allows businesses to send any message (not just templates) within 24 ho
 ### Can I see messages from campaigns in the inbox?
 
 Yes. All messages — whether from campaigns or individual chats — appear in the conversation history for each contact.
+
+### A customer messaged two of my numbers. Why do I see two chats?
+
+Each of your numbers keeps its own chat, so every reply goes out from the number the customer wrote to and each number's history stays clear. The two chats are linked: open either one and click the **2 chats** tag in the header to switch to the other. See [Switch between a customer's chats](#switch-between-a-customers-chats).
+
+### What does the blue dot on the chats tag mean?
+
+The customer has unread messages in one of their chats on another of your numbers. Click the tag and open that chat to read them.
+
+### Why does one chat say "Read only"?
+
+The number that chat belongs to has been disconnected from Waplify. You can still open the chat and read the conversation. To reply from that number again, an owner or admin needs to [connect it](../getting-started/connect-whatsapp.md) again.
 
 ### Why can't I see some contacts in the inbox?
 
