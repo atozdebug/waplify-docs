@@ -37,6 +37,18 @@ Photos and videos get a WhatsApp-ready copy made automatically, so they send wit
 - Switch between **Grid view** and **List view**.
 ![The Media library with file type tabs, search and the Upload button](/img/docs/account/media-library-page.png)
 
+### Open a file
+
+Click a file to open it. The window shows:
+
+- a preview of the file, with its type and size;
+- who added it and when, for example **Added 28 Nov 2026 by Priya Sharma**;
+- whether it is ready to send on WhatsApp;
+- **Used in**: the sequences, chatbot flows and quick responses that send this file.
+
+From the same window you can **Copy link**, **Download** or **Move to trash**.
+![A file's window showing who added it, where it is used, and the Copy link and Download buttons](/img/docs/account/media-library-file-window.png)
+
 ### Rename, copy a link or download
 
 Click the **⋮** menu on a file:
@@ -59,6 +71,16 @@ Files in the trash are deleted for good after 30 days.
 2. Confirm. The file is removed from your library and storage, and this can't be undone.
 
 If the file is still used by a sequence, a chatbot flow or a quick response, Waplify tells you first. If you delete it anyway, those messages go out without it.
+
+### Work with several files at once
+
+1. Tick the box in the top-left corner of each file you want. On a computer, the box shows when you point at a file; on a phone it is always there. Once one file is ticked, clicking any other file ticks it too.
+2. A bar appears at the bottom of the screen with the number of files you picked. Click **Move to trash** or **Delete permanently**. In **Trash**, the bar has **Restore** and **Delete permanently** instead.
+![Two files ticked, and the bar at the bottom with Move to trash and Delete permanently](/img/docs/account/media-library-select-many.png)
+
+To clear your choice, click **X** on the bar.
+
+When you delete several files permanently, Waplify asks you to confirm first. Files still used by a sequence, a chatbot flow or a quick response are kept, and Waplify tells you how many.
 
 ### Pick a file from the library
 
@@ -100,6 +122,10 @@ The **Storage** button at the top of the page shows how much space your files us
 ### What happens to a file I move to the trash?
 
 It stays in **Trash** for 30 days, and you can restore it any time in that period. After 30 days it is deleted for good. If a sequence, chatbot flow or quick response still uses it, it is kept, and the 30 days start again.
+
+### A file says "Preparing for WhatsApp". What does that mean?
+
+Waplify is making a copy of the file that WhatsApp accepts, usually for a large video. This normally takes under a minute, and the label goes away by itself. You can pick the file in a send screen once it is ready.
 
 ### Can I get back a file I deleted permanently?
 
