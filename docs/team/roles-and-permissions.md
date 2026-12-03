@@ -111,7 +111,7 @@ Not sure? Start with the **lowest** role that could plausibly do the job. You ca
 **Who it's for:** customer-support representatives who spend most of their day in the chat inbox.
 
 **Can do:**
-- View customer chats — how much they see depends on their **view scope**: all conversations, their assigned chats plus the unassigned queue, or only their assigned chats (see below)
+- View customer chats. How much they see depends on **Chats they can see**: all chats, their chats plus unassigned ones, or only chats assigned to them (see below)
 - Reply to chats (send WhatsApp messages to customers)
 - View the contact list
 - Create a new contact (useful when a customer messages for the first time)
@@ -132,19 +132,19 @@ Not sure? Start with the **lowest** role that could plausibly do the job. You ca
 
 **Tip:** Agent is the safest role to hand out freely. Even if an Agent account is compromised, the attacker cannot delete data, send broadcasts to all your customers, or touch billing.
 
-#### Agent view scope
+#### Agent view scope: Chats they can see {#agent-view-scope}
 
-Agents have one extra setting the other roles don't: a **view scope** that controls how much of the inbox they see. There are three options:
+Agents have one extra setting the other roles don't: **Chats they can see**, which controls how much of the inbox they see. There are three options:
 
-| View scope | What the agent sees |
+| Chats they can see | What the agent sees |
 |------------|---------------------|
-| **All conversations** | Every conversation in the workspace, like the rest of the team |
-| **Assigned + unassigned** (default) | Conversations assigned to them, plus the **Unassigned** queue so they can pick up new chats |
-| **Only their assigned chats** | Just the conversations assigned to them — no unassigned queue, and nothing assigned to other agents |
+| **All chats** | Every conversation in the workspace, like the rest of the team |
+| **Their chats and unassigned ones** (default) | Conversations assigned to them, plus the **Unassigned** queue so they can pick up new chats |
+| **Only chats assigned to them** | Just the conversations assigned to them. No unassigned queue, and nothing assigned to other agents |
 
-Pick **Only their assigned chats** when you want an agent to focus strictly on their own customers and never see the rest of the team's conversations. With this scope the **Unassigned** tab is hidden, and the agent can't open, search, or reply to a chat that isn't theirs.
+Pick **Only chats assigned to them** when you want an agent to focus strictly on their own customers and never see the rest of the team's conversations. With this scope the **Unassigned** tab is hidden, and the agent can't open, search, or reply to a chat that isn't theirs.
 
-You choose the scope when inviting an agent, and you can change it any time from the **Team** page using the **View scope** dropdown on the agent's row. The agent picks up the change the next time they refresh or sign in. Owners, Admins, and Managers always see all conversations — view scope applies only to Agents. See [Working as a Team in the Inbox](../chat/team-inbox.md).
+You choose this when inviting an agent, and you can change it any time: on the **Team** page, click the agent's row, change **Chats they can see** and click **Save changes**. The agent picks up the change the next time they refresh or sign in. Owners, Admins, and Managers always see all conversations. This setting applies only to Agents. See [Working as a Team in the Inbox](../chat/team-inbox.md).
 
 ## Module access: change what one person can open
 
@@ -153,14 +153,13 @@ A role gives everyone the same access. **Module access** lets you change it for 
 Owners and admins can do this, for Admins, Managers and Agents.
 
 1. Go to **Settings > Team**.
-2. Click the **⋯** menu on the person's row.
-3. Under "Access", click **Module access**.
-![The Module access item in a team member's menu](/img/docs/team/roles-and-permissions-module-access-menu.png)
-4. For each module, pick a level: **Off**, **View** or **Manage**. The level their role gives them is selected to start with. A module you change shows a **Custom** label.
-![The Module access window with an Off, View and Manage choice for each module](/img/docs/team/roles-and-permissions-module-access.png)
-5. Click **Save**. Their open tabs update on their own.
+2. Click the person's row. The Edit member panel opens.
+3. Under **What they can open**, click **Change**.
+4. For each module, pick a level: **Off**, **View** or **Manage**. The level their role gives them is selected to start with.
+![The What they can open section in the Edit member panel, with an Off, View and Manage choice for each module](/img/docs/team/roles-and-permissions-module-access.png)
+5. Click **Save changes**. Their open tabs update on their own.
 
-On the team list, a person with changed access shows a **Custom access** badge. Point at it to see what is different.
+On the team list, a person with changed access shows a **Custom access** tag under their role.
 
 **The modules:** Inbox, Contacts, Campaigns, Templates and forms, Chatbot flows, Sequences, Commerce, Media library, Integrations, Settings, Team and Developer. A few use their own words for the levels:
 
@@ -174,9 +173,9 @@ On the team list, a person with changed access shows a **Custom access** badge. 
 - Only Admins can get **Manage** on **Team** or turn **Developer** on. For anyone else, those choices are locked.
 - You can't give someone more access than you have yourself.
 - **Changing a person's role resets their module access** to the new role's levels.
-- To undo your changes, open **Module access** again and click **Reset to role defaults**.
+- To undo your changes, open the person's panel, click **Change** under **What they can open**, then click **Reset to** (for example **Reset to Agent defaults**).
 
-You can also set module access while inviting someone: in the invite window, tick **Customise access** and pick the levels before you click **Send Invite**.
+You can also set module access while inviting someone: in the invite window, click **Change** next to **Change what they can open** and pick the levels before you click **Send invite**.
 
 ## Full capability matrix
 
@@ -236,28 +235,28 @@ Each row in the matrix falls into one of these categories:
 ### How to invite a team member and pick a role
 
 1. Go to **Settings > Team**.
-2. Click **Invite Member** in the top-right.
-3. Enter the person's email address.
-4. Pick a role from the dropdown — Admin, Manager, or Agent. You'll see a short summary of that role's capabilities below the dropdown.
-5. If you picked **Agent**, choose a **view scope** — *All conversations*, *Assigned + unassigned* (default), or *Only their assigned chats*. See [Agent view scope](#agent-view-scope) above.
-6. Click **Send Invite**.
+2. Click **Invite member**.
+3. Enter the person's **Email**.
+4. Pick a **Role**: Admin, Manager or Agent. Each choice says in one line what that role can do. Click **Compare roles** to see the full list.
+5. If you picked **Agent**, choose **Chats they can see**: *Their chats and unassigned ones* (default), *All chats* or *Only chats assigned to them*. See [Agent view scope](#agent-view-scope) above.
+6. Click **Send invite**.
 
 The invited person receives an email with a link. When they click it, they can either:
 - sign up with a new password (if they don't have a Waplify account), or
 - sign in to their existing Waplify account and join your workspace.
 
-![The Invite Team Member window with the Role list open: Admin, Manager, Agent](/img/docs/team/roles-and-permissions-invite-role.png)
+![The Invite a team member window with the Admin, Manager and Agent role choices](/img/docs/team/roles-and-permissions-invite-role.png)
 
 ### How to change a team member's role
 
 1. Go to **Settings > Team**.
-2. Find the member in the **Members** list.
-3. Click the **⋯** (three dots) menu on their row.
-4. Under "Change role", pick the new role.
+2. Click the member's row. The Edit member panel opens.
+3. Under **Role**, pick the new role.
+4. Click **Save changes**.
 
-The new role takes effect immediately. The member may need to refresh their browser to see the updated menus.
+The new role takes effect straight away. The member may need to refresh their browser to see the updated menus.
 
-![A team member's menu with Change role, Access, Status and Danger zone](/img/docs/team/roles-and-permissions-change-role.png)
+![The Edit member panel with the Role choices and Save changes](/img/docs/team/roles-and-permissions-change-role.png)
 
 ### How to deactivate or remove a member
 
@@ -266,11 +265,11 @@ The new role takes effect immediately. The member may need to refresh their brow
 **Remove** is permanent. The member loses access and can only be re-added via a fresh invitation.
 
 1. Go to **Settings > Team**.
-2. Click the **⋯** menu on the member's row.
-3. Under "Status", click **Deactivate** (or **Reactivate** if already deactivated).
-4. Or under "Danger zone", click **Remove from team**.
+2. Click the member's row to open their panel.
+3. At the bottom, click **Deactivate** (or **Reactivate** if already deactivated).
+4. Or click **Remove from team**.
 
-Both actions ask for confirmation. Deactivated members are logged out within a few seconds.
+Both actions ask you to confirm. You can also find them in the **⋯** menu on the member's row. Reactivating someone needs a free agent seat. Deactivated members are logged out within a few seconds.
 
 ### How to see what role you have
 
@@ -333,13 +332,13 @@ No. Bulk imports and exports are a Manager-and-above action.
 
 ### Can I limit an agent to only their own chats?
 
-Yes. Each agent has a **view scope** setting with three options:
+Yes. Each agent has a **Chats they can see** setting with three options:
 
-- **All conversations** — they see everything, like the rest of the team.
-- **Assigned + unassigned** (default) — they see their own chats plus the shared unassigned queue, so they can pick up new customers.
-- **Only their assigned chats** — they see *only* the conversations assigned to them. No unassigned queue, and nothing belonging to other agents.
+- **All chats**: they see everything, like the rest of the team.
+- **Their chats and unassigned ones** (default): they see their own chats plus the shared unassigned queue, so they can pick up new customers.
+- **Only chats assigned to them**: they see *only* the conversations assigned to them. No unassigned queue, and nothing belonging to other agents.
 
-Pick **Only their assigned chats** for the strictest setting — the Unassigned tab is hidden and the agent can't open or reply to anyone else's chat. Set or change it from the Team page. Owners, admins, and managers always see everything.
+Pick **Only chats assigned to them** for the strictest setting. The Unassigned tab is hidden and the agent can't open or reply to anyone else's chat. Set or change it from the Team page. Owners, admins, and managers always see everything.
 
 ### Does changing a role take effect immediately?
 
@@ -369,7 +368,7 @@ No. A person has exactly one role per workspace. If someone needs a bit more tha
 
 Almost always a permission issue. Check their role — Managers and Agents cannot delete contacts, broadcasts, or templates. Either promote them or have an Owner/Admin do the deletion.
 
-### Why can't I see the "Invite Member" button?
+### Why can't I see the "Invite member" button?
 
 You are probably signed in as a Manager or Agent. Only Owners and Admins can invite. Ask an Owner or Admin to send the invite, or have them promote you first.
 

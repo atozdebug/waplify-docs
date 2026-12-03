@@ -9,6 +9,10 @@ Importing contacts from a spreadsheet now happens step by step. Waplify reads yo
 
 <!-- truncate -->
 
+:::note Updated
+On 29 November 2026 the import changed again: it now has four steps (Upload, Match columns, Tags, Review) and takes up to 200,000 contacts per file. Some choices below have moved or changed. See [Contact Import in Four Clear Steps](/changelog/2026/11/29/contact-import-in-four-steps) and the [Import Contacts](/docs/contacts/import-contacts) page.
+:::
+
 ## How to import
 
 1. Go to **Contacts** and click **Bulk Upload**.

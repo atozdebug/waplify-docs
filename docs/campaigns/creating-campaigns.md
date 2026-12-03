@@ -19,8 +19,8 @@ A campaign (also called a broadcast) lets you send a WhatsApp message to many co
 
 ### Step-by-step campaign creation
 
-1. Go to **Campaigns** from the sidebar and click **Create Campaign**
-<!-- screenshot: Campaigns page with Create Campaign button -->
+1. Go to **Campaigns** from the sidebar and click **New Campaign**
+![The New Campaign button on the Campaigns page](/img/docs/campaigns/creating-campaigns-new.png)
 2. Enter a **campaign name** and an optional **description**
 3. Select your connected **WhatsApp number** if you have more than one
 4. Choose an **approved template** from the dropdown
@@ -29,11 +29,12 @@ A campaign (also called a broadcast) lets you send a WhatsApp message to many co
    - **Map to a contact field** (e.g., first name, phone number) so each contact gets a personalized message
    - Or **enter a fixed value** that will be the same for all recipients
 6. If the template has a **media header** (image, video, or document), upload your media file
-<!-- screenshot: Variable mapping and media upload section -->
+![Variable Configuration: $first_name fills in each contact's first name](/img/docs/campaigns/creating-campaigns-variables.png)
 7. Choose your **recipients**:
    - **Select contacts** individually from your contact list
    - **Select contact groups** to send to everyone in those groups
-8. Click **Create Campaign** to save it
+8. Check **Retry failed messages** (on by default). See [Retry failed messages](#retry-failed-messages) below.
+9. Click **Create Campaign** to save it
 
 ### Sending the campaign
 
@@ -43,6 +44,24 @@ A campaign (also called a broadcast) lets you send a WhatsApp message to many co
 <!-- screenshot: Campaign details page with Send Campaign button -->
 4. Or click **Schedule** to set a date and time for automatic sending (see [Scheduling Campaigns](./scheduling-campaigns.md))
 
+### Retry failed messages
+
+Sometimes WhatsApp can't deliver a message for a short while, for example when a customer has received too many business messages that day. Waplify can send those messages again later, on its own.
+
+1. On the campaign form, find the **Retry failed messages** card. **Enable Retry** is on by default.
+2. Pick a **Retry type**:
+   - **Smart retry** (recommended): up to 3 retries. Messages held back by WhatsApp's limits wait 24, 48 and 72 hours after sending. Other short-lived failures wait 6, 12 and 24 hours.
+   - **Custom retry**: choose up to 3 retries yourself, each 1 to 72 hours after the attempt before it. Click **Add retry** for another one.
+
+![The Retry failed messages card with Enable Retry, Smart retry and Custom retry](/img/docs/campaigns/creating-campaigns-retry.png)
+
+Good to know:
+
+- Only temporary failures are retried. Numbers that are not on WhatsApp, and other permanent errors, are not.
+- **Each re-send uses a message credit.** If you don't have enough credits, the retry waits.
+- Contacts who were deleted, opted out or changed their number in the meantime are skipped.
+- On the campaign's details page, **Retry progress** shows each attempt. Click **Retry Now** to send the next round straight away, or **Cancel retries** to stop. The **Delivery issues** card lists each contact as **Retrying**, **Recovered** or **Not delivered**.
+
 ### Viewing campaign results
 
 After sending, the campaign details page shows real-time delivery stats (see [Campaign Reports](./campaign-reports.md) for a detailed breakdown):
@@ -50,7 +69,7 @@ After sending, the campaign details page shows real-time delivery stats (see [Ca
 - **Delivered** — messages that reached the contact's phone
 - **Read** — messages that were opened and read
 - **Failed** — messages that could not be delivered
-<!-- screenshot: Campaign delivery statistics dashboard -->
+![Campaign results: Sent, Delivered, Read, Replied, Clicked and Failed](/img/docs/campaigns/campaign-reports-metrics.png)
 
 You can also **export** the contact list with delivery status to a CSV file.
 
@@ -71,7 +90,7 @@ No. All recipients must be imported as contacts in Waplify before you can includ
 
 ### What happens if a message fails?
 
-Failed messages are tracked in the campaign report. Common reasons include invalid phone numbers, numbers not on WhatsApp, or billing issues on Meta. You can see the specific failure reason for each contact.
+Failed messages are tracked in the campaign report. Common reasons include invalid phone numbers, numbers not on WhatsApp, or billing issues on Meta. You can see the specific failure reason for each contact. If **Retry failed messages** is on, Waplify sends temporary failures again later on its own. See [Retry failed messages](#retry-failed-messages).
 
 ### Can I edit a campaign after creating it?
 

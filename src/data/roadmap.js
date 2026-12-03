@@ -9,7 +9,7 @@
 // - Group small items into one card per area so each column stays short.
 // - Change `updated` every time you edit this file.
 
-export const updated = '26 Nov 2026';
+export const updated = '3 Dec 2026';
 
 export const columns = [
   {
@@ -72,7 +72,7 @@ export const columns = [
       {
         tag: 'Team inbox',
         title: 'Inbox upgrades',
-        text: "Typing indicator, private notes, sending a form in chat, shortcut commands for quick replies, and the sender's name on every message.",
+        text: "Private notes, sending a form in chat, shortcut commands for quick replies, and the sender's name on every message.",
       },
       {
         tag: 'Team inbox',
@@ -82,7 +82,7 @@ export const columns = [
       {
         tag: 'Campaigns',
         title: 'Campaign upgrades',
-        text: "Retry failed messages, see your daily sending limit and what's left, plus bulk actions, export and delete.",
+        text: "See your daily sending limit and what's left, plus bulk actions, export and delete.",
       },
       {
         tag: 'Templates',
@@ -132,11 +132,6 @@ export const columns = [
         text: "Send to your most engaged contacts first, then reach the rest over the next few days, to protect your number's quality.",
       },
       {
-        tag: 'Contacts',
-        title: 'Faster contact imports',
-        text: 'Upload big contact lists in the background while you keep working.',
-      },
-      {
         tag: 'API',
         title: 'Developer tools',
         text: 'Signed webhooks, interactive API docs, and adding contacts to sequences or assigning chats through the API.',
@@ -148,34 +143,34 @@ export const columns = [
 // The latest 5 Changelog posts. `to` is the post's page under /changelog.
 export const recentlyShipped = [
   {
+    date: '29 Nov 2026',
+    title: 'A simpler Team page, with Copy invite link',
+    tag: 'Team',
+    to: '/changelog/2026/11/29/simpler-team-page',
+  },
+  {
+    date: '29 Nov 2026',
+    title: 'Contact import in four clear steps',
+    tag: 'Contacts',
+    to: '/changelog/2026/11/29/contact-import-in-four-steps',
+  },
+  {
+    date: '27 Nov 2026',
+    title: 'Go to Flow: split a big bot into small flows',
+    tag: 'Flows',
+    to: '/changelog/2026/11/27/go-to-flow',
+  },
+  {
+    date: '25 Nov 2026',
+    title: 'Delete chats, and mark many as read at once',
+    tag: 'Inbox',
+    to: '/changelog/2026/11/25/delete-chats-and-mark-many-as-read',
+  },
+  {
     date: '25 Nov 2026',
     title: 'Module access: choose what each teammate can open',
     tag: 'Team',
     to: '/changelog/2026/11/25/module-access-for-each-teammate',
-  },
-  {
-    date: '20 Nov 2026',
-    title: 'Media library: all your files in one place',
-    tag: 'Media',
-    to: '/changelog/2026/11/20/media-library',
-  },
-  {
-    date: '19 Nov 2026',
-    title: 'A cleaner Templates page with message previews',
-    tag: 'Templates',
-    to: '/changelog/2026/11/19/new-templates-page',
-  },
-  {
-    date: '13 Nov 2026',
-    title: 'Change your WhatsApp profile photo from Waplify',
-    tag: 'Account',
-    to: '/changelog/2026/11/13/whatsapp-profile-photo',
-  },
-  {
-    date: '12 Nov 2026',
-    title: 'A new way to import contacts',
-    tag: 'Contacts',
-    to: '/changelog/2026/11/12/new-contact-import',
   },
 ];
 

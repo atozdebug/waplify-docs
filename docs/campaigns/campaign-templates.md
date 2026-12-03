@@ -24,7 +24,7 @@ When creating a campaign, you select a message template and personalize it for y
 If your template has variables (like `{{1}}`, `{{2}}`), you need to tell Waplify what values to insert:
 
 1. After selecting a template, the **variable mapping section** appears
-<!-- screenshot: Variable mapping interface -->
+![Variable Configuration: $first_name fills in each contact's first name](/img/docs/campaigns/creating-campaigns-variables.png)
 2. For each variable, you have two options:
    - **Map to a contact field** — the value changes per contact (e.g., map `{{1}}` to "First Name")
    - **Fixed value** — the same value for every recipient (e.g., a promo code or URL)

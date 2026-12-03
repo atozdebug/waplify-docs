@@ -20,7 +20,7 @@ Variables are placeholders in your template that get replaced with real values w
 
 When creating a campaign with this template:
 1. You will see each variable listed
-<!-- screenshot: Variable mapping section during campaign creation -->
+![Variable Configuration: $first_name fills in each contact's first name](/img/docs/campaigns/creating-campaigns-variables.png)
 2. For each variable, choose one of:
    - **Map to a contact field** — e.g., map `{{1}}` to "First Name" so each contact gets their own name
    - **Enter a fixed value** — e.g., set `{{3}}` to a tracking URL that is the same for everyone

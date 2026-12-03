@@ -17,7 +17,7 @@ This is the easiest way — you fill in the template details right inside Waplif
 
 1. Go to the **Templates** page in Waplify
 2. Click **Create Template**
-<!-- screenshot: Templates page with Create Template button -->
+![The Create Template button on the Templates page](/img/docs/templates/creating-templates-page.png)
 3. Choose your **template category**:
    - **Marketing** — promotions, offers, updates, newsletters
    - **Utility** — order confirmations, shipping updates, reminders

@@ -118,6 +118,35 @@ A **blue dot** on the tag means another chat with this customer has unread messa
 
 If a number has been disconnected, its chat says **Read only** in the menu. You can still open it and read the history.
 
+### Selecting several chats
+
+You can mark many chats as read, or delete them, in one go.
+
+1. In the chat list, click the **⋯** menu at the top and pick **Select chats**. (You can also pick **Select** in a chat's own menu, or hold Ctrl and click a chat.)
+2. Tick the chats you want. **Select all** picks every chat loaded in the list.
+3. In the bar at the top, click **Mark as read**, or **Delete chats** (Owners and Admins only).
+4. Press **Esc** or click the **X** to leave.
+
+![Two chats selected, with the Mark as read and Delete chats buttons in the bar above the list](/img/docs/chat/inbox-overview-select-chats.png)
+
+**Mark as read** clears the unread mark for your whole team, not just for you.
+
+### Deleting a chat
+
+Owners and Admins can delete a chat they no longer need in the inbox.
+
+1. Open the chat, click **More actions** (**⋯**) at the top right, and click **Delete chat**. Or use **Delete chats** after selecting several (see above).
+2. Read the message and click **Delete chat** to confirm.
+
+![The Delete chat window, with Cancel and Delete chat](/img/docs/chat/inbox-overview-delete-chat.png)
+
+What deleting does:
+
+- The chat's messages are removed from the inbox **for everyone in your team**. There is no undo.
+- The customer keeps their copy on WhatsApp.
+- Campaign reports and your dashboard numbers do not change.
+- If the customer messages you again, the chat comes back with only the new messages.
+
 ### Checking conversation counts
 
 At the top of the inbox, you can see a summary of your conversations by status — how many are open, how many total conversations you have.

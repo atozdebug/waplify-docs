@@ -52,6 +52,17 @@ Forgot your password? Use the **Forgot Password** link on the login screen to re
 
 If you belong to more than one Waplify organisation, click your name at the bottom of the sidebar. The menu lists your **Organisations**. Click one to switch to it.
 
+### Read receipts and typing indicator
+
+Two switches in **Settings > General** decide what your customers see while your team works in Waplify:
+
+- **Read receipts**: when on, customers see blue ticks once someone on your team opens their chat in Waplify. Messages you read in the WhatsApp Business app on your phone are not affected.
+- **Typing indicator**: when on, customers see "typing..." while someone on your team writes a reply in Waplify. WhatsApp only shows this together with blue ticks, so it needs **Read receipts** on. Your chatbot does not show it.
+
+Both are on to start with. Change them and click **Save Changes**. Only the Owner and Admins can change these settings.
+
+![The Read receipts and Typing indicator cards in Settings > General](/img/docs/account/account-settings-read-receipts.png)
+
 ### Notifications
 
 Waplify keeps you informed with in-app notifications. Click the **bell icon** in the top bar to open your notification center.

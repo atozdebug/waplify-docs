@@ -15,7 +15,7 @@ After sending a campaign, Waplify tracks how each message performs in real time.
 
 1. Go to **Campaigns** from the sidebar
 2. Click on any campaign to open its **details page**
-<!-- screenshot: Campaign details page with delivery metrics -->
+![Campaign results: Sent, Delivered, Read, Replied, Clicked and Failed](/img/docs/campaigns/campaign-reports-metrics.png)
 3. You will see the following metrics:
    - **Sent** — messages successfully sent to WhatsApp servers
    - **Delivered** — messages that reached the contact's phone
@@ -34,7 +34,7 @@ After sending a campaign, Waplify tracks how each message performs in real time.
 ### Viewing individual contact results
 
 1. On the campaign details page, scroll down to the **contacts list**
-<!-- screenshot: Campaign contacts list with per-contact delivery status -->
+![Each contact with their delivery status, and the error for a failed message](/img/docs/campaigns/campaign-reports-contacts.png)
 2. Each contact shows their individual delivery status
 3. For failed messages, you can see the specific **failure reason**
 
@@ -73,4 +73,6 @@ Stats update in **real time**. Sent and delivered statuses usually appear within
 
 ### Can I resend to contacts whose messages failed?
 
-Currently, you would need to create a new campaign targeting only the contacts whose messages failed. You can identify them from the campaign export. To send at a better time, try [scheduling the follow-up campaign](./scheduling-campaigns.md).
+Yes, for temporary failures. Turn on **Retry failed messages** when you create the campaign, and Waplify sends them again later on its own. The **Delivery issues** card on the campaign shows who is **Retrying**, **Recovered** or **Not delivered**. See [Retry failed messages](./creating-campaigns.md#retry-failed-messages).
+
+Messages that failed for good, for example because the number is not on WhatsApp, are not retried. To reach those contacts another way, create a new campaign for them from the campaign export.
