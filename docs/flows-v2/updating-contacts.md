@@ -1,6 +1,6 @@
 ---
 title: Update Contact Details
-description: Save answers back to a contact from inside your WhatsApp bot — set custom fields, add or remove tags, manage groups, and update details with the Update Contact block in Waplify Flows V2
+description: Save answers back to a contact from inside your WhatsApp bot — set custom fields, add or remove tags, manage groups, and update details with the Update Contact block in Waplify Automations
 sidebar_position: 8
 keywords: [WhatsApp bot update contact, save custom field from chatbot, add tag automatically, contact group automation, WhatsApp CRM automation]
 ---

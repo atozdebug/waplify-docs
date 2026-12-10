@@ -57,7 +57,7 @@ On the **Contacts** page, use **Filters** to narrow your list by any custom fiel
 Custom fields aren't just for storage — they personalize your messaging:
 
 - **In templates and messages** — drop a field's value into the text so each customer sees their own detail.
-- **In [Flows V2](/docs/flows-v2/what-is-flows-v2)** — read a custom field to make decisions, and write to one with the [Update Contact](/docs/flows-v2/updating-contacts) block so your bot can save what it learns straight onto the contact.
+- **In [Automations](/docs/flows-v2/what-is-flows-v2)**: read a custom field to make decisions, and write to one with the [Update Contact](/docs/flows-v2/updating-contacts) block so your bot can save what it learns straight onto the contact.
 
 ## Tips & best practices
 

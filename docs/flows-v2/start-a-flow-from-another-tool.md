@@ -1,6 +1,6 @@
 ---
 title: Start a Flow from Another Tool
-description: Use a Webhook trigger to start a Waplify Flows V2 chatbot from Google Sheets, Zapier, or your CRM whenever a lead arrives or a value changes
+description: Use a Webhook trigger to start a Waplify Automations chatbot from Google Sheets, Zapier, or your CRM whenever a lead arrives or a value changes
 sidebar_position: 7
 keywords: [WhatsApp webhook trigger, start flow from Google Sheets, WhatsApp automation lead, Zapier WhatsApp, trigger chatbot from CRM]
 ---

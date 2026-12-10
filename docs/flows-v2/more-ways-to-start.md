@@ -1,6 +1,6 @@
 ---
 title: More Ways to Start a Flow
-description: Start a Waplify Flows V2 chatbot automatically — from a Click-to-WhatsApp ad, or whenever a contact is created or updated — so the right message goes out at exactly the right moment
+description: Start a Waplify Automations chatbot automatically — from a Click-to-WhatsApp ad, or whenever a contact is created or updated — so the right message goes out at exactly the right moment
 sidebar_position: 7.3
 keywords: [Click to WhatsApp ad automation, WhatsApp ad auto reply, start flow on contact change, WhatsApp lead automation, CTWA flow trigger, WhatsApp welcome message ad]
 ---

@@ -1,6 +1,6 @@
 ---
 title: Monitor Your Flows
-description: See and replay every conversation your Waplify Flows V2 chatbot has handled, with statuses, filters, and step-by-step session history
+description: See and replay every conversation your Waplify Automations chatbot has handled, with statuses, filters, and step-by-step session history
 sidebar_position: 7
 keywords: [WhatsApp bot analytics, flow sessions, chatbot conversation history, flow monitoring, replay WhatsApp bot]
 ---
@@ -11,11 +11,11 @@ Once a flow is live, you'll want to see how it's doing — who it talked to, whe
 
 ## Open Flow Sessions
 
-1. Go to **Flows V2** in the sidebar
+1. Go to **Automations** in the sidebar
 2. Find the flow you want to check
 3. Open its menu and choose **View Sessions**
 
-<!-- screenshot: Flows V2 list with a flow's menu open and "View Sessions" highlighted -->
+![A flow's menu on the Automations page with View Sessions](/img/docs/flows-v2/monitoring-your-flows-menu.png)
 
 A **session** is one customer's run through the flow — from the trigger that started it to wherever they finished.
 

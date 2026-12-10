@@ -1,6 +1,6 @@
 ---
 title: Logic & Branching
-description: Send a WhatsApp conversation down the right path with conditions, switches, business hours, delays, and delivery checks in Waplify Flows V2
+description: Send a WhatsApp conversation down the right path with conditions, switches, business hours, delays, and delivery checks in Waplify Automations
 sidebar_position: 4
 keywords: [WhatsApp bot logic, conditional flow, if then WhatsApp bot, business hours bot, flow branching]
 ---

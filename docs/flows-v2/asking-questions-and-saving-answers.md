@@ -1,13 +1,13 @@
 ---
 title: Ask Questions & Save Answers
-description: Capture customer input with validation and reuse it anywhere in your flow using variables and personalization in Waplify Flows V2
+description: Capture customer input with validation and reuse it anywhere in your flow using variables and personalization in Waplify Automations
 sidebar_position: 3
 keywords: [WhatsApp bot ask question, capture WhatsApp input, WhatsApp form bot, flow variables, personalize WhatsApp message]
 ---
 
 ## Ask questions and save answers
 
-The biggest upgrade in Flows V2 is that your bot can **ask** for information and **save** what the customer sends. Every answer is checked automatically, so you only collect clean data — and you can reuse it later to personalize messages or make decisions.
+The biggest strength of Automations is that your bot can **ask** for information and **save** what the customer sends. Every answer is checked automatically, so you only collect clean data — and you can reuse it later to personalize messages or make decisions.
 
 ## Ask blocks
 

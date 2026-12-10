@@ -166,7 +166,7 @@ const GUIDE_TIERS = [
   {
     label: 'Go Further',
     guides: [
-      { title: 'Automation Flows', desc: 'Build visual chatbots', link: '/docs/automation/conversational-flows', icon: Icons.automation },
+      { title: 'Automations', desc: 'Build visual chatbots', link: '/docs/flows-v2/what-is-flows-v2', icon: Icons.automation },
       { title: 'Team Management', desc: 'Invite members and set roles', link: '/docs/team/managing-your-team', icon: Icons.team },
       { title: 'Billing & Plans', desc: 'Subscriptions, payments, invoices', link: '/docs/billing/subscription-plans', icon: Icons.billing },
       { title: 'Account Settings', desc: 'Manage your profile and preferences', link: '/docs/account/account-settings', icon: Icons.settings },

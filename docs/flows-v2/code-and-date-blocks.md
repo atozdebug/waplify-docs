@@ -1,6 +1,6 @@
 ---
 title: Code & Date Tools
-description: Transform data mid-conversation in Waplify Flows V2 with the Code block (run JavaScript) and the Date & Time block (format, shift, and compare dates) — no external tools needed
+description: Transform data mid-conversation in Waplify Automations with the Code block (run JavaScript) and the Date & Time block (format, shift, and compare dates) — no external tools needed
 sidebar_position: 6.5
 keywords: [WhatsApp bot custom code, flow JavaScript block, WhatsApp date formatting, calculate dates in flow, WhatsApp automation logic, flow data transformation]
 ---
@@ -47,7 +47,7 @@ Use **Add / Subtract** to build reminder dates ("we'll check back in 3 days") an
 The **Code** block runs a small snippet of **JavaScript** to transform the information in your flow. Use it when the built-in blocks can't quite do the calculation you need — like scoring a lead from several answers, cleaning up a piece of text, or reshaping data before you send it on.
 
 :::note For developers
-The Code block is the most technical block in Flows V2. If you're not comfortable with JavaScript, the [Condition](./logic-and-branching.md), [Switch](./logic-and-branching.md), and Date & Time blocks cover most needs without any code.
+The Code block is the most technical block in Automations. If you're not comfortable with JavaScript, the [Condition](./logic-and-branching.md), [Switch](./logic-and-branching.md), and Date & Time blocks cover most needs without any code.
 :::
 
 ### What your code can see
@@ -86,7 +86,7 @@ The block has a built-in **Test** button: run your snippet against sample data r
 
 ## Frequently asked questions
 
-### Do I need to know how to code to use Flows V2?
+### Do I need to know how to code to use Automations?
 
 No. The Date & Time block and every other block are no-code. The **Code** block is the one advanced option for people who want to write a little JavaScript — it's completely optional.
 

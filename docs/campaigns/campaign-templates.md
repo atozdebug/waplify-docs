@@ -13,8 +13,8 @@ When creating a campaign, you select a message template and personalize it for y
 
 ### Selecting a template for your campaign
 
-1. During campaign creation, you will see a **template dropdown**
-<!-- screenshot: Template selection dropdown showing available templates -->
+1. During campaign creation, click **Select a template** under **Message Template**. The **Pick a template** box opens.
+![The Pick a template box with your approved templates](/img/docs/campaigns/creating-campaigns-template.png)
 2. Only **approved** templates appear in the list
 3. Select the template you want to use
 4. A **preview** of the template will be shown so you can see what the message will look like

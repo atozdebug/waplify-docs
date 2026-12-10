@@ -14,11 +14,11 @@ Instead of sending a campaign immediately, you can schedule it to go out at a sp
 ### Scheduling a campaign
 
 1. Create a campaign as usual (see [Creating Campaigns](./creating-campaigns.md))
-2. Instead of clicking **Send Campaign**, look for the **Schedule** option
-<!-- screenshot: Schedule option on campaign page -->
-3. Select the **date** and **time** you want the campaign to be sent
-4. Choose your **timezone** to make sure it sends at the right time for your audience
-5. Confirm the schedule
+2. Under **Scheduling**, choose **Schedule for a specific time**
+![Schedule for a specific time, with timezone, date and time](/img/docs/campaigns/scheduling-campaigns-option.png)
+3. Choose your **timezone** to make sure it sends at the right time for your audience
+4. Select the **date** and **time** you want the campaign to be sent
+5. Click **Schedule Campaign**
 
 :::info
 Waplify checks for scheduled campaigns every minute. Your campaign will be sent within 60 seconds of the scheduled time.

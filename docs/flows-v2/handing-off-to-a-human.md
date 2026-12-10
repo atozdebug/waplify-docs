@@ -1,6 +1,6 @@
 ---
 title: Hand Off to a Human
-description: Pass a WhatsApp conversation from your bot to a teammate at the right moment with the Assign to Agent block in Waplify Flows V2
+description: Pass a WhatsApp conversation from your bot to a teammate at the right moment with the Assign to Agent block in Waplify Automations
 sidebar_position: 5
 keywords: [WhatsApp bot to human handover, assign chat to agent, WhatsApp live agent, bot handoff, team inbox]
 ---

@@ -17,7 +17,7 @@ Use it for booking requests, order details, registrations, support tickets, quot
 
 ### 1. Build the form
 
-1. Go to **Flows V2 → Forms** and click **New form**.
+1. Go to **Settings**, then **Forms** (under Integrations), and click **Create Form**.
 2. Give it a name you'll recognise later.
 3. Add the pieces you need from the builder, then arrange them in the order the customer should see them.
 
@@ -68,7 +68,7 @@ You can use their answers in later steps: send a confirmation that repeats their
 
 ### 5. Read the responses
 
-Go to **Flows V2 → Forms**, open your form, and choose **Submissions**.
+Go to **Settings** > **Forms**, find your form, and click **View submissions**.
 
 - Every submission is a row, with a column per question.
 - **Photos appear as thumbnails** you can open full size.

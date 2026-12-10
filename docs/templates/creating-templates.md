@@ -22,7 +22,7 @@ This is the easiest way — you fill in the template details right inside Waplif
    - **Marketing** — promotions, offers, updates, newsletters
    - **Utility** — order confirmations, shipping updates, reminders
    - **Authentication** — one-time passwords (OTP), login verification
-<!-- screenshot: template category selection -->
+![The Marketing, Utility and Authentication tabs under Set up your template](/img/docs/templates/creating-templates-category.png)
 4. Enter a **template name** (use lowercase with underscores, e.g., `welcome_offer`)
 5. Select the **language** for your template
 6. Write your **message body** — this is the main content of your message
@@ -32,7 +32,7 @@ This is the easiest way — you fill in the template details right inside Waplif
    - **Buttons** (quick reply, URL, phone number, or copy code)
 <!-- screenshot: Waplify template builder with body, header, footer, and buttons -->
 8. Add **sample content** if your template uses variables — Meta uses this to review your template
-9. Click **Submit** — Waplify will send your template to Meta for approval
+9. Click **Submit for approval**. Waplify sends your template to Meta for approval. (Not ready yet? Click **Save as draft**.)
 
 ### Special Marketing template types
 
@@ -48,7 +48,7 @@ While building a template, you can set a **message validity period** — sometim
 1. In the template builder, find the **Message validity period** section
 2. Turn on **Set custom validity for your message**
 3. Choose a duration from the dropdown
-<!-- screenshot: Message validity period setting in the template builder -->
+![The Set custom validity for your message switch, turned on](/img/docs/templates/creating-templates-validity.png)
 
 The available durations depend on the template category:
 
@@ -71,7 +71,7 @@ If you prefer, you can also create templates directly on Meta's website and then
 Templates you create or change on Meta's website appear in Waplify **automatically** — you don't need to import them by hand.
 
 If you want to refresh the list immediately, go to the **Templates** page and click **Sync from Meta** (the round arrows next to the search box). This pulls the latest status and content for every template straight from Meta.
-<!-- screenshot: Templates page with the Sync from Meta button -->
+![The Sync from Meta button next to the search box on the Templates page](/img/docs/templates/creating-templates-sync.png)
 
 ## Tips & best practices
 

@@ -9,7 +9,7 @@
 // - Group small items into one card per area so each column stays short.
 // - Change `updated` every time you edit this file.
 
-export const updated = '3 Dec 2026';
+export const updated = '10 Dec 2026';
 
 export const columns = [
   {
@@ -58,11 +58,6 @@ export const columns = [
         tag: 'AI',
         title: 'AI agents with a goal',
         text: 'Give an AI agent a job, like booking a demo or qualifying a lead, and it carries the conversation until the job is done.',
-      },
-      {
-        tag: 'Automation',
-        title: 'Business hours replies',
-        text: 'Switch on an automatic reply for messages that arrive after your working hours.',
       },
       {
         tag: 'Automation',
@@ -143,6 +138,18 @@ export const columns = [
 // The latest 5 Changelog posts. `to` is the post's page under /changelog.
 export const recentlyShipped = [
   {
+    date: '7 Dec 2026',
+    title: 'Filter contacts by several tags at once',
+    tag: 'Contacts',
+    to: '/changelog/2026/12/07/filter-by-several-tags',
+  },
+  {
+    date: '2 Dec 2026',
+    title: 'Flows V2 is now Automations, with a library of ready-made ones',
+    tag: 'Automation',
+    to: '/changelog/2026/12/02/automations-library',
+  },
+  {
     date: '29 Nov 2026',
     title: 'A simpler Team page, with Copy invite link',
     tag: 'Team',
@@ -159,18 +166,6 @@ export const recentlyShipped = [
     title: 'Go to Flow: split a big bot into small flows',
     tag: 'Flows',
     to: '/changelog/2026/11/27/go-to-flow',
-  },
-  {
-    date: '25 Nov 2026',
-    title: 'Delete chats, and mark many as read at once',
-    tag: 'Inbox',
-    to: '/changelog/2026/11/25/delete-chats-and-mark-many-as-read',
-  },
-  {
-    date: '25 Nov 2026',
-    title: 'Module access: choose what each teammate can open',
-    tag: 'Team',
-    to: '/changelog/2026/11/25/module-access-for-each-teammate',
   },
 ];
 

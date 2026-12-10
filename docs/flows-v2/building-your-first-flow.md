@@ -1,21 +1,21 @@
 ---
 title: Build Your First Flow
-description: How to build, trigger, validate, and publish a WhatsApp chatbot in the Waplify Flows V2 builder
+description: How to build, trigger, validate, and publish a WhatsApp chatbot in the Waplify Automations builder
 sidebar_position: 2
 keywords: [WhatsApp flow builder, build WhatsApp chatbot, publish WhatsApp flow, flow triggers, flow validation]
 ---
 
 ## Build your first flow
 
-This guide walks you through the Flows V2 builder — adding blocks, choosing how the flow starts, checking it for problems, and publishing it.
+This guide walks you through the Automations builder: adding blocks, choosing how the flow starts, checking it for problems, and publishing it.
 
 ### Create a flow
 
-1. Go to **Flows V2** in the sidebar
-2. Click **Create flow**
+1. Go to **Automations** in the sidebar
+2. Click **New Flow**
 3. Give it a name at the top of the builder, then start adding blocks
 
-<!-- screenshot: Flows V2 list page with the Create flow button -->
+![The New Flow button on the Automations page](/img/docs/flows-v2/building-your-first-flow-new.png)
 
 ### Get to know the builder
 
@@ -137,4 +137,4 @@ Publish it (or use a test keyword) and message your own WhatsApp number to walk 
 
 ### Where do I see the conversations my flow handled?
 
-On the **Flows V2** list, open a flow's menu and choose **View Sessions**. See [Monitor your flows](./monitoring-your-flows.md).
+On the **Automations** page, open a flow's menu and choose **View Sessions**. See [Monitor your flows](./monitoring-your-flows.md).

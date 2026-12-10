@@ -1,6 +1,6 @@
 ---
 title: Connect to Other Tools
-description: Call an external API or read and write Google Sheets from inside a Waplify Flows V2 chatbot using connector blocks
+description: Call an external API or read and write Google Sheets from inside a Waplify Automations chatbot using connector blocks
 sidebar_position: 6
 keywords: [WhatsApp bot API, flow API call, WhatsApp Google Sheets, connector block, WhatsApp automation integration]
 ---

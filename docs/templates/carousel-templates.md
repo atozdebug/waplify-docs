@@ -18,7 +18,7 @@ Carousels are perfect for showing off several products, services, or offers at o
 1. Go to the **Templates** page in Waplify
 2. Click **Create Template**
 3. Under category, choose **Marketing**, then pick the **Media carousel** type
-<!-- screenshot: template category screen with Media carousel selected -->
+![Media carousel selected under the Marketing tab](/img/docs/templates/carousel-templates-category.png)
 4. Enter a **template name** (lowercase letters, numbers, and underscores only — for example, `summer_collection`)
 5. Choose the **language** for your template
 

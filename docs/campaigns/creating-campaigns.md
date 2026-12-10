@@ -23,8 +23,8 @@ A campaign (also called a broadcast) lets you send a WhatsApp message to many co
 ![The New Campaign button on the Campaigns page](/img/docs/campaigns/creating-campaigns-new.png)
 2. Enter a **campaign name** and an optional **description**
 3. Select your connected **WhatsApp number** if you have more than one
-4. Choose an **approved template** from the dropdown
-<!-- screenshot: Template selection dropdown in campaign creation -->
+4. Under **Message Template**, click **Select a template**, then pick an approved template in the **Pick a template** box
+![The Pick a template box with your approved templates](/img/docs/campaigns/creating-campaigns-template.png)
 5. If the template has **variables** (like customer name), you will see a mapping section:
    - **Map to a contact field** (e.g., first name, phone number) so each contact gets a personalized message
    - Or **enter a fixed value** that will be the same for all recipients
@@ -33,16 +33,19 @@ A campaign (also called a broadcast) lets you send a WhatsApp message to many co
 7. Choose your **recipients**:
    - **Select contacts** individually from your contact list
    - **Select contact groups** to send to everyone in those groups
+   - Using **Select Contacts**? Click **Filter** to narrow the list, for example **Tags** **is any of** `vip` and `diwali` (see [Filter by several tags](/docs/contacts/tags#filter-by-several-tags-at-once))
 8. Check **Retry failed messages** (on by default). See [Retry failed messages](#retry-failed-messages) below.
-9. Click **Create Campaign** to save it
+9. Under **Scheduling**, choose **Send Manually**, or **Schedule for a specific time** to let Waplify send it for you (see [Scheduling Campaigns](./scheduling-campaigns.md))
+10. Click **Create Campaign** (or **Schedule Campaign** if you picked a time)
 
 ### Sending the campaign
 
-1. After creating, you will be taken to the **campaign details page**
-2. Review the template, recipients, and media
-3. Click **Send Campaign** to start sending immediately
-<!-- screenshot: Campaign details page with Send Campaign button -->
-4. Or click **Schedule** to set a date and time for automatic sending (see [Scheduling Campaigns](./scheduling-campaigns.md))
+1. After you create it, you are taken back to the **Campaigns** list. A campaign you will send yourself shows there as a **Draft**.
+2. Click **Send** on the campaign's row
+3. Check the message in the **Send Campaign** box, then click **Send Campaign** to start sending
+![The Send button on a draft campaign in the Campaigns list](/img/docs/campaigns/creating-campaigns-send.png)
+
+A scheduled campaign needs nothing more. It starts on its own at the time you picked.
 
 ### Retry failed messages
 

@@ -34,6 +34,22 @@ Typing a new tag name creates it. There's no need to set tags up in advance.
 - **Filter the inbox** to show only chats with a certain tag.
 - **Target a campaign** at everyone carrying a tag, instead of building a group by hand.
 
+### Filter by several tags at once
+
+You can find everyone who has **any** of a few tags in one go, for example everyone tagged `vip` or `diwali`.
+
+1. On the **Contacts** page, click **Filter**
+2. In the **Filter Contacts** box, choose **Tags** as the field
+3. Choose **is any of** (or **is none of** to leave those people out)
+4. Pick the tags under **Select tags…**. You can pick as many as you like.
+5. Click **Apply**
+
+![Filter Contacts with Tags is any of two tags](/img/docs/contacts/tags-filter-any-of.png)
+
+When you open a contact from the filtered list and go back, your filters are still there.
+
+The same filter works when you pick who gets a [campaign](/docs/campaigns/creating-campaigns) or enters a [drip sequence](/docs/sequences/creating-a-sequence): choose **Select Contacts**, click **Filter**, and use **Tags** with **is any of**.
+
 ### Managing your tags
 
 Over time, tags get messy — someone types `vip`, someone else types `VIP customer`. Tidy them under **Settings → Tags**.
