@@ -21,6 +21,7 @@ You will see the cart in the chat, and the order itself under **Commerce → Ord
 
 - **In the inbox** - the cart shows in the conversation, so whoever is handling that customer sees it in context.
 - **In Commerce → Orders** - every order in one list, with the customer, the items, the total, and its status.
+- **In the chat's info panel** - the **Orders** section shows that customer's 5 most recent orders, with items, amount, order status and payment status. Click an order to open it, or **View all** to see all their orders in Commerce → Orders.
 
 Open an order to see the full item list, the quantities, and which products they map to in your catalog.
 

@@ -16,7 +16,7 @@ Message templates are the foundation of WhatsApp business messaging. Every campa
 This is the easiest way — you fill in the template details right inside Waplify, and it submits everything to Meta for you.
 
 1. Go to the **Templates** page in Waplify
-2. Click **Create Template**
+2. Click **Create Template**. (Want a head start? Choose **Start from library** from the arrow next to it. See [Template Library](./template-library.md).)
 ![The Create Template button on the Templates page](/img/docs/templates/creating-templates-page.png)
 3. Choose your **template category**:
    - **Marketing** — promotions, offers, updates, newsletters
@@ -40,6 +40,18 @@ When you choose the **Marketing** category, you can build more than a standard m
 
 - **Media carousel** — a set of 2 to 10 swipeable cards, each with its own image or video and buttons. Ideal for showcasing several products at once. See [Carousel Templates](./carousel-templates.md) for a full walkthrough.
 - **Limited-time offer** — adds a live countdown timer and a tappable coupon-code button, so customers can see exactly how long a deal lasts.
+
+### Authentication templates: how the code reaches your app
+
+When you pick the **Authentication** category, a **Code delivery setup** section appears. It decides how the customer gets the one-time code from WhatsApp into your app or website.
+
+- **Copy code** (the default): the customer copies the code and pastes it in. Quick to set up and works everywhere.
+- **One-tap auto-fill**: the customer taps a button and the code fills in by itself. If that can't work, it falls back to Copy code.
+- **Zero-tap auto-fill**: the code fills in without any tap. Android only. Tick the zero-tap terms box to submit.
+
+One-tap and zero-tap need your Android app's details under **Android app setup**: the **Package name** and the **App signature hash**. You can add up to 5 apps with **Add another app**. Your app developer has these details.
+
+![The Code delivery setup section with Copy code, One-tap and Zero-tap options](/img/docs/templates/creating-templates-code-delivery.png)
 
 ### Message validity period (optional)
 

@@ -67,7 +67,7 @@ export const columns = [
       {
         tag: 'Team inbox',
         title: 'Inbox upgrades',
-        text: "Private notes, sending a form in chat, shortcut commands for quick replies, and the sender's name on every message.",
+        text: "Shortcut commands for quick replies, and the sender's name on every message.",
       },
       {
         tag: 'Team inbox',
@@ -151,6 +151,12 @@ export const recentlyShipped = [
   },
   {
     date: '29 Nov 2026',
+    title: 'Template library: start from a ready-made template',
+    tag: 'Templates',
+    to: '/changelog/2026/11/29/template-library',
+  },
+  {
+    date: '29 Nov 2026',
     title: 'A simpler Team page, with Copy invite link',
     tag: 'Team',
     to: '/changelog/2026/11/29/simpler-team-page',
@@ -160,12 +166,6 @@ export const recentlyShipped = [
     title: 'Contact import in four clear steps',
     tag: 'Contacts',
     to: '/changelog/2026/11/29/contact-import-in-four-steps',
-  },
-  {
-    date: '27 Nov 2026',
-    title: 'Go to Flow: split a big bot into small flows',
-    tag: 'Flows',
-    to: '/changelog/2026/11/27/go-to-flow',
   },
 ];
 

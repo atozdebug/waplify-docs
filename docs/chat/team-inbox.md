@@ -76,8 +76,25 @@ Every conversation has an **info panel** alongside the messages, showing who you
 - **Customer journey** — key milestones, such as when they first messaged you
 - **Marketing opt-in** — whether the customer has agreed to receive marketing messages
 - **Handoff history** — who the conversation has been assigned to, and any notes left along the way
+- **Notes** — private notes your team keeps about this customer (see below)
 
 ![The customer info panel beside a chat](/img/docs/chat/team-inbox-info-panel.png)
+
+### Leaving notes for your team
+
+Use **Notes** in the info panel to keep private notes about a customer, like "Prefers delivery after 6 pm" or "Asked for a bulk quote". Customers never see notes.
+
+1. Open a chat and find the **Notes** section in the info panel
+2. Click **Add note**
+3. Type your note and click the tick to save it (or press Ctrl+Enter)
+
+![The Notes section in the info panel, with two notes and a new one being written](/img/docs/chat/team-inbox-notes.png)
+
+Good to know:
+
+- Notes belong to the **contact**, so they show in every chat with that customer.
+- Everyone on your team who can see contacts can read them. You need permission to edit contacts to write one.
+- Only the person who wrote a note can edit it. The writer, or an owner or admin, can delete it. Deleting can't be undone.
 
 ## Tips & best practices
 

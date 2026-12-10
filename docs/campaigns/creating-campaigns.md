@@ -95,6 +95,10 @@ No. All recipients must be imported as contacts in Waplify before you can includ
 
 Failed messages are tracked in the campaign report. Common reasons include invalid phone numbers, numbers not on WhatsApp, or billing issues on Meta. You can see the specific failure reason for each contact. If **Retry failed messages** is on, Waplify sends temporary failures again later on its own. See [Retry failed messages](#retry-failed-messages).
 
+### Why did my campaign stop with "Sending stopped"?
+
+If the first 30 messages of a campaign all fail with the same WhatsApp error, the problem is almost always with the campaign itself, not the contacts: for example the template, the media, or your WhatsApp account. Waplify then stops the campaign and does not try the rest, so you don't send the same broken message to everyone. The campaign shows as **Failed**, and its **Timeline** shows a **Sending stopped** card with the error and what to fix. Fix it and send the campaign again. If even one message goes through, Waplify never stops the campaign this way.
+
 ### Can I edit a campaign after creating it?
 
 You can edit a campaign that is still in **draft** status. Once a campaign has been sent, it cannot be edited.

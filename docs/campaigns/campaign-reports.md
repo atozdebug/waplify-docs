@@ -31,6 +31,10 @@ After sending a campaign, Waplify tracks how each message performs in real time.
 | **Read** | The contact opened the message (only if they have read receipts on) |
 | **Failed** | The message could not be delivered — check the failure reason |
 
+### When a campaign stops early
+
+Open the campaign and click **Timeline**. A red dot on it means something needs your attention. If the first 30 messages all failed with the same WhatsApp error, Waplify stops the campaign and shows a **Sending stopped** card with the reason and the next step. The contacts who were not tried show "Not sent" with the same reason.
+
 ### Viewing individual contact results
 
 1. On the campaign details page, scroll down to the **contacts list**

@@ -34,6 +34,23 @@ Waplify keeps a record of all your payments and generates invoices for each tran
 2. Click **Retry Payment** to attempt the payment again
 3. The Razorpay payment window will open for you to complete the transaction
 
+### Adding your billing details to past invoices
+
+Your invoices show the billing details you had when you paid. If you add something later, such as your GSTIN or business address, Waplify can add it to earlier invoices that left it blank.
+
+1. Go to **Settings > Subscription** and find the **Billing details** card
+2. Fill in the missing details and click **Save**. They appear on your next invoice.
+3. If earlier invoices are missing any of these details, the **Update previous invoices?** box opens. Each invoice shows what will be added, for example "Adds: GSTIN / tax number".
+4. Click **Update** to add the details, or **Not now** to leave them. If you choose Not now, a note with a **Review** button stays on the page so you can do it later.
+
+![The Update previous invoices box listing invoices and the details they will get](/img/docs/billing/payments-and-invoices-past-invoices.png)
+
+Good to know:
+
+- Waplify only **fills in blanks**. Nothing an invoice already shows is changed.
+- Some invoices can't be updated here, for example when the GST return for that month may already be filed, or when the new details would change how tax was charged. The box lists these under **Needs support** with the reason. Email support@waplify.io to change them.
+- Only people who can manage billing see this.
+
 ### Understanding your charges
 
 Waplify has **two separate types of charges**:
@@ -60,7 +77,7 @@ Waplify uses Razorpay, which supports credit cards, debit cards, UPI, net bankin
 
 ### Can I get a GST invoice?
 
-Invoice details depend on your account information. Make sure your business details are correctly set up in your [Account Settings](../account/account-settings.md).
+Yes. Add your business name, address and GSTIN under **Settings > Subscription > Billing details**. They appear on every invoice after that, and you can add them to earlier invoices too. See [Adding your billing details to past invoices](#adding-your-billing-details-to-past-invoices).
 
 ### What happens if my payment fails?
 

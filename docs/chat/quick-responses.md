@@ -19,10 +19,29 @@ Quick Responses are pre-written message templates you can use in the chat inbox.
 3. Fill in:
    - **Name** — a short label to identify this response (e.g., "Business Hours")
    - **Message** — the actual text you want to send
-   - **Type** — choose text, image, video, audio, or document
+   - **Type** — choose text, image, video, audio, document, or **Form**
 4. If you chose a media type, upload the media file
 5. For a **text** quick response, you can optionally add **buttons** — see [Adding buttons](#adding-buttons-to-a-quick-response) below
 6. Click **Save**
+
+### Sending a WhatsApp Form from a quick response
+
+Save a [WhatsApp Form](/docs/flows-v2/whatsapp-forms) as a quick response, and your team can send it in two clicks.
+
+1. When creating the quick response, set **Type** to **Form**
+2. Under **Form**, pick one of your published forms (**Choose a published form**)
+3. Set the **Button label** the customer taps (for example "Open form"), and an optional **Header** and **Footer**
+4. Click **Save**
+
+In a chat, pick the quick response. The **Send form** box opens with everything filled in. Check it and click **Send form**. The customer gets your message with a button that opens the form inside WhatsApp, and their answers show up in the chat and under Forms.
+
+![The Send form box in a chat](/img/docs/chat/quick-responses-send-form.png)
+
+Good to know:
+
+- Only **published** forms can be sent. If a form is unpublished later, the quick response asks you to choose another one.
+- Like any normal reply, it can only be sent while the 24-hour chat window is open.
+- The **Form** type only shows if your plan includes WhatsApp forms.
 
 ### Adding buttons to a quick response
 
