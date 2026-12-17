@@ -9,7 +9,7 @@
 // - Group small items into one card per area so each column stays short.
 // - Change `updated` every time you edit this file.
 
-export const updated = '10 Dec 2026';
+export const updated = '17 Dec 2026';
 
 export const columns = [
   {
@@ -138,6 +138,12 @@ export const columns = [
 // The latest 5 Changelog posts. `to` is the post's page under /changelog.
 export const recentlyShipped = [
   {
+    date: '9 Dec 2026',
+    title: 'Shopify: separate messages for cash on delivery orders',
+    tag: 'Shopify',
+    to: '/changelog/2026/12/09/shopify-cash-on-delivery-orders',
+  },
+  {
     date: '7 Dec 2026',
     title: 'Filter contacts by several tags at once',
     tag: 'Contacts',
@@ -161,12 +167,7 @@ export const recentlyShipped = [
     tag: 'Team',
     to: '/changelog/2026/11/29/simpler-team-page',
   },
-  {
-    date: '29 Nov 2026',
-    title: 'Contact import in four clear steps',
-    tag: 'Contacts',
-    to: '/changelog/2026/11/29/contact-import-in-four-steps',
-  },
+
 ];
 
 // Where "Request a feature" goes: the website's Contact Us page.
