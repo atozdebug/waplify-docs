@@ -83,15 +83,20 @@ Your flow's status changes to **Active** and it starts responding to customers r
 
 ## Build with AI
 
-Don't want to start from a blank canvas? Click **Build with AI** in the toolbar. It opens a free AI assistant (in your own ChatGPT account) that turns a plain-English description into a ready-made flow:
+Don't want to start from a blank canvas? Click **Build with AI** in the toolbar. You describe the flow in plain words to an AI chat you already use (ChatGPT, Gemini or Claude, free accounts work too), and it writes the flow for you:
 
-1. Click **Build with AI**, then **Open AI Flow Builder**
-2. Describe the flow you want — for example: *"When someone messages 'hi', greet them, ask for their name and email, then send our price list."*
-3. The assistant gives you back a **flow file** (a `.json` file) — save it to your computer
-4. Back in Waplify, click **Import a flow file** (or the ⋯ menu → **Import JSON**) and choose the file
-5. The flow appears on the canvas — review it, **Validate**, and **Publish**
+1. Click **Build with AI**, then **Download AI kit**. This one file teaches the AI how Waplify flows work.
+2. Open ChatGPT, Gemini or Claude and attach the kit file to a new chat.
+3. In Waplify, click **Copy message**, paste it into the chat, and add the flow you want. For example: *"When someone messages 'hi', greet them, ask for their name and email, then send our price list."*
+4. The AI may ask a few quick questions, then replies with a block of code. Copy all of it.
+5. Back in Waplify, paste the code into the **Build with AI** box and click **Add to builder**. The flow appears on the canvas.
+6. Click **Save**, then **Validate**. If anything is flagged, paste the message back into the same AI chat and it sends a fixed version. Then **Publish**.
 
-<!-- screenshot: Build with AI dialog showing the describe → download → import steps -->
+<!-- screenshot: Build with AI dialog showing Download AI kit, Copy message and the paste box -->
+
+:::tip
+Keep using the same chat for changes, like "add a step that asks for their city". The AI remembers your flow and sends back the whole updated version. Prefer files? Save the code as a `.json` file and use **Import a .json file instead**.
+:::
 
 ## Import, export, and reuse
 
